@@ -12,7 +12,7 @@ Most people already have AI tools. What they lack is a clear picture of how the 
 
 - **1:1 calls** that close the gaps in understanding, so you know what the AI should do before anything gets built.
 - **Building inside your real systems**, the way a Forward Deployed Engineer does: CRM, inboxes, portals, the data you already work with.
-- **Rollout** until your team runs it on its own.
+- **Rollout and training** until your team runs it on its own.
 
 More about this: [striq.de/en/ai-consulting](https://striq.de/en/ai-consulting)
 
